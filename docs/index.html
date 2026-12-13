@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>诗入墨 · InkVerse — 望庐山瀑布</title>
-  <meta name="description" content="逐句欣赏李白《望庐山瀑布》的四幅水墨画，查看英文提示词和 Stable Diffusion 1.5 参数对照。">
+  <meta name="description" content="一次学习扩散模型的文生图实验。我们用 Stable Diffusion v1.5 为《望庐山瀑布》逐句作画，比较推理步数与引导系数对画面的影响。">
   <meta property="og:title" content="InkVerse · 诗入墨">
-  <meta property="og:description" content="Four ink landscapes for Li Bai’s poem Watching the Waterfall at Mount Lu.">
+  <meta property="og:description" content="A Stable Diffusion v1.5 experiment exploring how denoising steps and guidance shape four ink landscapes inspired by Li Bai’s poetry.">
   <meta property="og:image" content="https://alexyuanch.github.io/inkverse/images/scene2.png">
   <meta name="theme-color" content="#f7f5ee">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='3' fill='%23a73f2e'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-size='22' fill='white'%3E墨%3C/text%3E%3C/svg%3E">
@@ -36,6 +36,7 @@
         <p class="overline" data-en="Li Bai  ·  Tang dynasty">唐  ·  李白</p>
         <h1 id="title" lang="zh-CN">望庐山瀑布</h1>
         <p class="translation" lang="en">Watching the Waterfall at Mount Lu</p>
+        <p class="experiment"><span data-en="Diffusion experiment">扩散模型实验</span> · <a href="https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5" target="_blank" rel="noopener noreferrer" lang="en">Stable Diffusion v1.5 <svg aria-hidden="true"><use href="#up-right"/></svg></a></p>
         <div id="lines" class="lines" role="group" aria-label="选择诗句" data-label="Select a verse">
           <noscript>日照香炉生紫烟<br>遥看瀑布挂前川<br>飞流直下三千尺<br>疑是银河落九天</noscript>
         </div>
@@ -64,7 +65,7 @@
             <p class="overline" data-en="Settings study">参数对照</p>
             <h2 id="compare-title" data-en="Four studies of violet mist">紫烟四景</h2>
           </div>
-          <p class="note" data-en="The same prompt and seed (42) for the opening line. Compare the middle pair to see the effect of more steps, then the last two to see what stronger guidance does to the violet mist.">固定首句的提示词与随机种子 42。看中间两幅，观察步数增加时山脊的变化。再看最后两幅，比较引导系数对紫色浓淡的影响。</p>
+          <p class="note" data-en="To learn how diffusion models work, we kept the opening line’s prompt and seed (42) fixed. In the middle pair, denoising steps increase from 30 to 50. In the last pair, guidance rises from 7.5 to 10, deepening the violet mist.">学习扩散模型时，我们用“日照香炉生紫烟”做了这组对照，固定提示词和随机种子 42。中间两幅只把推理步数从 30 增至 50。最后两幅只把引导系数从 7.5 调到 10，山间的紫色就浓了许多。</p>
         </div>
         <div id="studies"></div>
         <p class="fine" data-en="Each time comes from one run on an RTX 4060 Laptop GPU. CFG denotes guidance scale. Select a study to enlarge it.">CFG 为引导系数。耗时来自 RTX 4060 Laptop GPU 上的单次记录。点按图片可放大。</p>
@@ -72,7 +73,7 @@
     </section>
   </main>
   <footer class="wrap">
-    <p data-en="Four lines by Li Bai, illustrated with Stable Diffusion 1.5 and hand-written prompts.">李白诗四句，以手写提示词和 Stable Diffusion 1.5 生成四幅水墨画。</p>
+    <p data-en="We wrote an English prompt for each line and used the pretrained Stable Diffusion v1.5 base model to render all four landscapes.">我们为每句诗手写一段英文提示词，用 Stable Diffusion v1.5 预训练基础模型生成四幅水墨画。</p>
     <a href="https://alexyuanch.github.io/#projects">Alex Yuan <svg aria-hidden="true"><use href="#up-right"/></svg></a>
   </footer>
   <dialog id="prompt" aria-labelledby="prompt-line">

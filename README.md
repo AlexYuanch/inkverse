@@ -2,7 +2,9 @@
 
 [**Open the gallery · 在线画廊**](https://alexyuanch.github.io/inkverse/)　/　[中文说明](README.zh-CN.md)
 
-Four lines of a poem, four views of Mount Lu. InkVerse pairs each line of Li Bai’s *Watching the Waterfall at Mount Lu* with a hand-written English prompt and renders it with Stable Diffusion 1.5.
+We built InkVerse to learn how diffusion models turn text into images. We wrote an English prompt for each line of Li Bai’s *Watching the Waterfall at Mount Lu* and used the pretrained [**Stable Diffusion v1.5 (SD 1.5)**](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) base model to generate four ink landscapes.
+
+For the opening line, we kept the prompt and random seed fixed to explore how denoising steps and guidance scale affect the mountain ridge and the violet mist. [Compare the four settings](https://alexyuanch.github.io/inkverse/#compare).
 
 | 日照香炉生紫烟 | 遥看瀑布挂前川 | 飞流直下三千尺 | 疑是银河落九天 |
 |:---:|:---:|:---:|:---:|

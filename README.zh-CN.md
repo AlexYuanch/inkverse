@@ -2,7 +2,9 @@
 
 [**进入在线画廊**](https://alexyuanch.github.io/inkverse/)　/　[English](README.md)
 
-李白写瀑布，先写山间的紫烟，再把视线移到悬瀑、飞流和银河。InkVerse 为《望庐山瀑布》的每句诗手写一段英文提示词，用 Stable Diffusion 1.5 生成四幅山水画。
+诗入墨是我们学习扩散模型时做的一次文生图实验。我们为李白《望庐山瀑布》的每句诗手写一段英文提示词，用 [**Stable Diffusion v1.5（SD 1.5）**](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) 预训练基础模型生成四幅水墨画。
+
+我们选取“日照香炉生紫烟”做[四组参数对照](https://alexyuanch.github.io/inkverse/#compare)，固定提示词和随机种子，观察推理步数和引导系数如何影响山脊的轮廓与紫烟的浓淡。
 
 | 日照香炉生紫烟 | 遥看瀑布挂前川 | 飞流直下三千尺 | 疑是银河落九天 |
 |:---:|:---:|:---:|:---:|
