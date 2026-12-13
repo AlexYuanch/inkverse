@@ -43,10 +43,10 @@ nav svg,footer svg { width: 14px; height: 14px }
 :lang(en).overline { font: 12px/1.5 var(--mono); text-transform: uppercase; letter-spacing: .13em }
 h1 { margin: 18px 0 7px; font: 500 clamp(46px,5.05vw,73px)/1.25 var(--song); letter-spacing: .07em }
 .translation { font: italic clamp(17px,1.6vw,22px)/1.4 var(--serif); color: var(--dim) }
-.experiment { margin-top: 13px; color: var(--dim); font-size: 14px }
-.experiment a { display: inline-flex; align-items: center; gap: 4px; color: var(--red); font-weight: 500; white-space: nowrap }
-.experiment a:hover { text-decoration: underline; text-underline-offset: 3px }
-.experiment svg { width: 13px; height: 13px }
+.model-credit { margin-top: 13px; color: var(--dim); font-size: 14px }
+.model-credit a { display: inline-flex; align-items: center; gap: 4px; color: var(--red); font-weight: 500; white-space: nowrap }
+.model-credit a:hover { text-decoration: underline; text-underline-offset: 3px }
+.model-credit svg { width: 13px; height: 13px }
 .lines { margin: clamp(20px,3.1vh,34px) 0 26px }
 .verse { display: grid; width: 100%; grid-template-columns: 42px 1fr auto; align-items: center; text-align: left; border-bottom: 1px solid var(--line); padding: 13px 0; position: relative }
 .verse:first-child { border-top: 1px solid var(--line) }
@@ -124,7 +124,7 @@ dialog::backdrop { background: #111711bf }
   .poem .overline:after { content:""; width: 32px; height: 1px; background: currentColor }
   h1 { margin-block: 9px 4px; font-size: clamp(34px,9vw,45px) }
   .translation { font-size: 16px }
-  .experiment { margin-top: 9px; font-size: clamp(12px,3.3vw,14px); text-align: center }
+  .model-credit { margin-top: 9px; font-size: clamp(12px,3.3vw,14px); text-align: center }
   .painting { order: 1; width: min(100%,48svh); min-width: min(100%,285px); margin-top: 23px }
   figcaption { margin-top: 15px }
   .thumb { width: 36px }

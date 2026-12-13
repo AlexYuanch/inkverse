@@ -1,4 +1,4 @@
-"""Optional image-conditioned LoRA experiment for the SD 1.5 U-Net."""
+"""Optional LoRA fine-tuning for the SD 1.5 U-Net using image and caption pairs."""
 
 import argparse
 from pathlib import Path

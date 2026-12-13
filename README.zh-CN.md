@@ -2,7 +2,7 @@
 
 [**进入在线画廊**](https://alexyuanch.github.io/inkverse/)　/　[English](README.md)
 
-诗入墨是我们学习扩散模型时做的一次文生图实验。我们为李白《望庐山瀑布》的每句诗手写一段英文提示词，用 [**Stable Diffusion v1.5（SD 1.5）**](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) 预训练基础模型生成四幅水墨画。
+诗入墨用 [**Stable Diffusion v1.5（SD 1.5）**](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) 为李白的《望庐山瀑布》逐句作画。每句诗配有一段手写的英文提示词，四幅水墨画均由预训练基础模型生成。
 
 我们选取“日照香炉生紫烟”做[四组参数对照](https://alexyuanch.github.io/inkverse/#compare)，固定提示词和随机种子，观察推理步数和引导系数如何影响山脊的轮廓与紫烟的浓淡。
 
@@ -58,7 +58,7 @@ python main.py --compare --seed 42 --output output/lushan
 | 50 | 7.5 | 12.51 | [查看](docs/images/steps-50-cfg-7.5.png) |
 | 50 | 10.0 | 12.60 | [查看](docs/images/steps-50-cfg-10.png) |
 
-## 可选的 LoRA 实验
+## 可选的 LoRA 微调
 
 画廊展示基础模型的生成结果。若要尝试微调，请另备与配置中各段提示词匹配的参考图，按顺序命名为 `scene1.png`、`scene2.png` 等。脚本用 VAE 编码图像，只训练 U-Net 注意力投影层中的低秩适配器。可先用 `--inspect` 查看可训练参数量。少量样本容易过拟合。
 

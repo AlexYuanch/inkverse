@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>诗入墨 · InkVerse — 望庐山瀑布</title>
-  <meta name="description" content="一次学习扩散模型的文生图实验。我们用 Stable Diffusion v1.5 为《望庐山瀑布》逐句作画，比较推理步数与引导系数对画面的影响。">
+  <meta name="description" content="诗入墨用 Stable Diffusion v1.5 为李白《望庐山瀑布》逐句作画。浏览四幅水墨画和对应的提示词，比较推理步数与引导系数对画面的影响。">
   <meta property="og:title" content="InkVerse · 诗入墨">
-  <meta property="og:description" content="A Stable Diffusion v1.5 experiment exploring how denoising steps and guidance shape four ink landscapes inspired by Li Bai’s poetry.">
+  <meta property="og:description" content="Explore four ink landscapes generated with Stable Diffusion v1.5, one for each line of Li Bai’s poem Watching the Waterfall at Mount Lu.">
   <meta property="og:image" content="https://alexyuanch.github.io/inkverse/images/scene2.png">
   <meta name="theme-color" content="#f7f5ee">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='3' fill='%23a73f2e'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-size='22' fill='white'%3E墨%3C/text%3E%3C/svg%3E">
@@ -36,7 +36,7 @@
         <p class="overline" data-en="Li Bai  ·  Tang dynasty">唐  ·  李白</p>
         <h1 id="title" lang="zh-CN">望庐山瀑布</h1>
         <p class="translation" lang="en">Watching the Waterfall at Mount Lu</p>
-        <p class="experiment"><span data-en="Diffusion experiment">扩散模型实验</span> · <a href="https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5" target="_blank" rel="noopener noreferrer" lang="en">Stable Diffusion v1.5 <svg aria-hidden="true"><use href="#up-right"/></svg></a></p>
+        <p class="model-credit"><span data-en="Text-to-image model">文生图模型</span> · <a href="https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5" target="_blank" rel="noopener noreferrer" lang="en">Stable Diffusion v1.5 <svg aria-hidden="true"><use href="#up-right"/></svg></a></p>
         <div id="lines" class="lines" role="group" aria-label="选择诗句" data-label="Select a verse">
           <noscript>日照香炉生紫烟<br>遥看瀑布挂前川<br>飞流直下三千尺<br>疑是银河落九天</noscript>
         </div>
@@ -62,13 +62,13 @@
       <div class="wrap">
         <div class="intro">
           <div>
-            <p class="overline" data-en="Settings study">参数对照</p>
-            <h2 id="compare-title" data-en="Four studies of violet mist">紫烟四景</h2>
+            <p class="overline" data-en="Compare settings">参数对照</p>
+            <h2 id="compare-title" data-en="Four views of violet mist">紫烟四景</h2>
           </div>
-          <p class="note" data-en="To learn how diffusion models work, we kept the opening line’s prompt and seed (42) fixed. In the middle pair, denoising steps increase from 30 to 50. In the last pair, guidance rises from 7.5 to 10, deepening the violet mist.">学习扩散模型时，我们用“日照香炉生紫烟”做了这组对照，固定提示词和随机种子 42。中间两幅只把推理步数从 30 增至 50。最后两幅只把引导系数从 7.5 调到 10，山间的紫色就浓了许多。</p>
+          <p class="note" data-en="All four images use the same prompt for the opening line and the same seed (42). In the middle pair, denoising steps increase from 30 to 50. In the last pair, guidance rises from 7.5 to 10, deepening the violet mist.">这四幅画都取自“日照香炉生紫烟”，使用相同的提示词和随机种子 42。中间两幅只把推理步数从 30 增至 50。最后两幅只把引导系数从 7.5 调到 10，山间的紫色就浓了许多。</p>
         </div>
         <div id="studies"></div>
-        <p class="fine" data-en="Each time comes from one run on an RTX 4060 Laptop GPU. CFG denotes guidance scale. Select a study to enlarge it.">CFG 为引导系数。耗时来自 RTX 4060 Laptop GPU 上的单次记录。点按图片可放大。</p>
+        <p class="fine" data-en="Each time comes from one run on an RTX 4060 Laptop GPU. CFG denotes guidance scale. Select an image to enlarge it.">CFG 为引导系数。耗时来自 RTX 4060 Laptop GPU 上的单次记录。点按图片可放大。</p>
       </div>
     </section>
   </main>
