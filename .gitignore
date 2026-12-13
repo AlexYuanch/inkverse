@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.playwright-cli/
+.DS_Store
+.env
+.env.*
+/models/
+/output/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin

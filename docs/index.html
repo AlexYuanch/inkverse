@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>诗入墨 · InkVerse — 望庐山瀑布</title>
+  <meta name="description" content="逐句欣赏李白《望庐山瀑布》的四幅水墨画，查看英文提示词和 Stable Diffusion 1.5 参数对照。">
+  <meta property="og:title" content="InkVerse · 诗入墨">
+  <meta property="og:description" content="Four ink landscapes for Li Bai’s poem Watching the Waterfall at Mount Lu.">
+  <meta property="og:image" content="https://alexyuanch.github.io/inkverse/images/scene2.png">
+  <meta name="theme-color" content="#f7f5ee">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='3' fill='%23a73f2e'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-size='22' fill='white'%3E墨%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./gallery.css">
+  <script src="./gallery.js" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="page" viewBox="0 0 24 24"><path d="M5 3h14v18H5ZM9 8h6m-6 4h6m-6 4h3"/></symbol>
+  </svg>
+  <header class="wrap mast">
+    <a href="#top" class="brand"><span class="seal" lang="zh-CN" aria-hidden="true">墨</span>InkVerse<span class="wordmark" lang="zh-CN">诗入墨</span></a>
+    <nav>
+      <a href="#compare" data-en="Compare settings">参数对照</a>
+      <a href="https://github.com/AlexYuanch/inkverse" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true"><use href="#up-right"/></svg></a>
+      <button id="language" type="button" lang="en">EN</button>
+    </nav>
+  </header>
+  <main>
+    <section class="exhibit wrap" aria-labelledby="title">
+      <div class="poem">
+        <p class="overline" data-en="Li Bai  ·  Tang dynasty">唐  ·  李白</p>
+        <h1 id="title" lang="zh-CN">望庐山瀑布</h1>
+        <p class="translation" lang="en">Watching the Waterfall at Mount Lu</p>
+        <div id="lines" class="lines" role="group" aria-label="选择诗句" data-label="Select a verse">
+          <noscript>日照香炉生紫烟<br>遥看瀑布挂前川<br>飞流直下三千尺<br>疑是银河落九天</noscript>
+        </div>
+        <div class="tools">
+          <button id="show-prompt" type="button"><svg aria-hidden="true"><use href="#page"/></svg><span data-en="View prompt">查看提示词</span></button>
+          <a id="save" href="./images/scene2.png" download><svg aria-hidden="true"><use href="#download"/></svg><span data-en="Save image">保存原图</span></a>
+        </div>
+      </div>
+      <figure class="painting">
+        <button id="zoom" class="mount" type="button" aria-label="放大画作" data-label="Enlarge painting">
+          <img id="art" src="./images/scene2.png" alt="松枝环绕的瀑布" width="512" height="512" fetchpriority="high">
+          <span class="expand"><svg aria-hidden="true"><use href="#expand"/></svg></span>
+        </button>
+        <figcaption>
+          <button type="button" class="prev" aria-label="上一幅" data-label="Previous painting"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <div id="thumbnails"></div>
+          <button type="button" class="next" aria-label="下一幅" data-label="Next painting"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </figcaption>
+        <span id="live" class="sr" aria-live="polite"></span>
+      </figure>
+    </section>
+    <section class="studies" id="compare" aria-labelledby="compare-title">
+      <div class="wrap">
+        <div class="intro">
+          <div>
+            <p class="overline" data-en="Settings study">参数对照</p>
+            <h2 id="compare-title" data-en="Four studies of violet mist">紫烟四景</h2>
+          </div>
+          <p class="note" data-en="The same prompt and seed (42) for the opening line. Compare the middle pair to see the effect of more steps, then the last two to see what stronger guidance does to the violet mist.">固定首句的提示词与随机种子 42。看中间两幅，观察步数增加时山脊的变化。再看最后两幅，比较引导系数对紫色浓淡的影响。</p>
+        </div>
+        <div id="studies"></div>
+        <p class="fine" data-en="Each time comes from one run on an RTX 4060 Laptop GPU. CFG denotes guidance scale. Select a study to enlarge it.">CFG 为引导系数。耗时来自 RTX 4060 Laptop GPU 上的单次记录。点按图片可放大。</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <p data-en="Four lines by Li Bai, illustrated with Stable Diffusion 1.5 and hand-written prompts.">李白诗四句，以手写提示词和 Stable Diffusion 1.5 生成四幅水墨画。</p>
+    <a href="https://alexyuanch.github.io/#projects">Alex Yuan <svg aria-hidden="true"><use href="#up-right"/></svg></a>
+  </footer>
+  <dialog id="prompt" aria-labelledby="prompt-line">
+    <button type="button" class="close" aria-label="关闭" data-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <h2 id="prompt-line" lang="zh-CN"></h2>
+    <h3 data-en="Prompt">提示词</h3>
+    <p id="positive" lang="en"></p>
+    <h3 data-en="Negative prompt">负面提示词</h3>
+    <p id="negative" lang="en"></p>
+    <button type="button" id="copy" data-en="Copy prompt">复制提示词</button>
+    <span id="status" role="status"></span>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="caption">
+    <button type="button" class="close" aria-label="关闭" data-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <img id="full" width="512" height="512" alt="">
+    <div class="toolbar">
+      <button type="button" class="prev" aria-label="上一幅" data-label="Previous painting"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <span id="caption" aria-live="polite"></span>
+      <button type="button" class="next" aria-label="下一幅" data-label="Next painting"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "models": {
+    "stable_diffusion_v1_5": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "local_path": "./models/stable-diffusion-v1-5"
+  },
+  "generation": {
+    "width": 512,
+    "height": 512,
+    "num_inference_steps": 30,
+    "guidance_scale": 7.5,
+    "seed": 42
+  },
+  "poems": [
+    {
+      "id": "wang_lushan_waterfall",
+      "title": "望庐山瀑布",
+      "author": "李白",
+      "dynasty": "唐",
+      "lines": [
+        "日照香炉生紫烟",
+        "遥看瀑布挂前川",
+        "飞流直下三千尺",
+        "疑是银河落九天"
+      ],
+      "full_text": "日照香炉生出紫色烟雾，远远望去瀑布像挂在前面的河流上。飞流直下仿佛有三千尺长，让人怀疑是银河从九天之上落下来。",
+      "prompts": {
+        "scene1": "A majestic mountain peak shrouded in purple mist at sunrise, sunlight filtering through clouds, traditional Chinese ink wash painting style, watercolor, elegant brush strokes, minimal composition",
+        "scene2": "A towering waterfall cascading down a steep cliff face, viewed from distance, traditional Chinese shanshui ink painting, flowing water rendered in white space technique, elegant and ethereal",
+        "scene3": "A powerful waterfall plunging straight down from great height, water spraying and mist rising, dramatic Chinese ink wash painting, bold brushwork, dynamic composition",
+        "scene4": "The Milky Way galaxy pouring down from the heavens like a waterfall, cosmic and mystical, traditional Chinese ink painting style, celestial imagery, dreamlike atmosphere"
+      },
+      "negative_prompt": "photorealistic, 3d render, cartoon, anime, western painting, bright colors, neon, photograph, realistic lighting, digital art, modern, photograph"
+    }
+  ]
+}

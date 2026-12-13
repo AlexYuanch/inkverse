@@ -1,0 +1,71 @@
+{
+  "scenes": [
+    {
+      "line": "日照香炉生紫烟",
+      "translation": "Sunlight turns the mist on Incense Burner Peak violet.",
+      "image": "scene1.png",
+      "prompt": "A majestic mountain peak shrouded in purple mist at sunrise, sunlight filtering through clouds, traditional Chinese ink wash painting style, watercolor, elegant brush strokes, minimal composition",
+      "alt": {
+        "zh": "淡紫色的雾气沿着山脊渐次散开。",
+        "en": "A wash of pale violet follows the mountain ridge."
+      }
+    },
+    {
+      "line": "遥看瀑布挂前川",
+      "translation": "In the distance, a waterfall hangs above the stream.",
+      "image": "scene2.png",
+      "prompt": "A towering waterfall cascading down a steep cliff face, viewed from distance, traditional Chinese shanshui ink painting, flowing water rendered in white space technique, elegant and ethereal",
+      "alt": {
+        "zh": "松枝从两侧伸入，白色瀑布垂落在崖壁之间。",
+        "en": "Pine branches frame a white cascade against the cliff."
+      }
+    },
+    {
+      "line": "飞流直下三千尺",
+      "translation": "It plunges straight down three thousand feet.",
+      "image": "scene3.png",
+      "prompt": "A powerful waterfall plunging straight down from great height, water spraying and mist rising, dramatic Chinese ink wash painting, bold brushwork, dynamic composition",
+      "alt": {
+        "zh": "一道白瀑劈开深色的山崖，崖顶散落着几株松树。",
+        "en": "A white waterfall divides two steep cliffs crowned with pines."
+      }
+    },
+    {
+      "line": "疑是银河落九天",
+      "translation": "Could the Milky Way have fallen from the highest heaven?",
+      "image": "scene4.png",
+      "prompt": "The Milky Way galaxy pouring down from the heavens like a waterfall, cosmic and mystical, traditional Chinese ink painting style, celestial imagery, dreamlike atmosphere",
+      "alt": {
+        "zh": "深色的山脊在薄雾中层叠，右侧留有墨迹。",
+        "en": "Dark ridges recede into mist, with brush marks at the right."
+      }
+    }
+  ],
+  "negative": "photorealistic, 3d render, cartoon, anime, western painting, bright colors, neon, photograph, realistic lighting, digital art, modern, photograph",
+  "settings": [
+    {
+      "steps": 20,
+      "cfg": 5,
+      "seconds": 5.18,
+      "image": "steps-20-cfg-5.png"
+    },
+    {
+      "steps": 30,
+      "cfg": 7.5,
+      "seconds": 7.62,
+      "image": "scene1.png"
+    },
+    {
+      "steps": 50,
+      "cfg": 7.5,
+      "seconds": 12.51,
+      "image": "steps-50-cfg-7.5.png"
+    },
+    {
+      "steps": 50,
+      "cfg": 10,
+      "seconds": 12.6,
+      "image": "steps-50-cfg-10.png"
+    }
+  ]
+}
